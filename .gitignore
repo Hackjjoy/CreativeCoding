@@ -1,0 +1,11 @@
+# Editor / OS
+.DS_Store
+*.swp
+
+# Playwright / test artifacts
+.playwright-mcp/
+*.local.png
+
+# Node (in case a project adds a build step later)
+node_modules/
+dist/

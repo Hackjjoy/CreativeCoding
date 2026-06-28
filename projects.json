@@ -1,0 +1,10 @@
+[
+  {
+    "id": "001-rotating-knot",
+    "title": "Rotating Knot",
+    "description": "Metallic torus knot with a slow hue shift, drifting particle field, and orbit controls.",
+    "tags": ["three.js", "geometry", "lighting"],
+    "accent": "#7aa2ff",
+    "date": "2026-06-28"
+  }
+]
